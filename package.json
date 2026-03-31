@@ -1,0 +1,51 @@
+{
+  "name": "mcp-crypto-sentiment",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MCP server for real-time crypto market sentiment analysis — fear/greed index, sentiment divergence, top movers, and market overview",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "start:http": "MCP_TRANSPORT=http node dist/index.js",
+    "start:stdio": "MCP_TRANSPORT=stdio node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "dev:http": "MCP_TRANSPORT=http ts-node src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "crypto",
+    "cryptocurrency",
+    "sentiment",
+    "fear-greed",
+    "bitcoin",
+    "trading",
+    "ai",
+    "claude",
+    "coingecko"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gravisongroup/mcp-crypto-sentiment.git"
+  },
+  "homepage": "https://github.com/gravisongroup/mcp-crypto-sentiment",
+  "bugs": {
+    "url": "https://github.com/gravisongroup/mcp-crypto-sentiment/issues"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.22.4",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT"
+}

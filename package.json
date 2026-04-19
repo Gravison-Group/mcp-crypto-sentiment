@@ -2,7 +2,7 @@
   "name": "mcp-crypto-sentiment",
   "version": "1.0.0",
   "type": "module",
-  "description": "MCP server for real-time crypto market sentiment analysis — fear/greed index, sentiment divergence, top movers, and market overview",
+  "description": "MCP server for real-time crypto market sentiment analysis \u2014 fear/greed index, sentiment divergence, top movers, and market overview",
   "main": "dist/index.js",
   "scripts": {
     "build": "tsc",
@@ -47,5 +47,9 @@
   "engines": {
     "node": ">=22.0.0"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "author": "Gravison Group",
+  "bin": {
+    "mcp-crypto-sentiment": "dist/index.js"
+  }
 }
